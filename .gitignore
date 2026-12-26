@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Локальная конфигурация может содержать токен доступа.
+config.ini
+
+# Данные синхронизации пользователя.
+sync_folder/*
+!sync_folder/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+
+# Логи
+*.log
+
+# Операционные системы
+.DS_Store
+Thumbs.db
